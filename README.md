@@ -87,25 +87,29 @@ plt.imshow(cv2.cvtColor(cropped_image, cv2.COLOR_BGR2RGB))  # Display the croppe
 plt.title("Cropped Image")  # Set title
 plt.axis('off')
 Output
-Image Translation
+# Image Translation
 • Original image is displayed
 
 • Translated image (shifted right and down) is displayed
 
-image image
-Image Scaling
+<img width="742" height="480" alt="image" src="https://github.com/user-attachments/assets/6b632246-10fc-42bd-81d3-6e1b479773a0" />
+<img width="741" height="482" alt="image" src="https://github.com/user-attachments/assets/3a47ab1b-a878-4a8f-894d-365019555d60" />
+
+# Image Scaling
 Original image is displayed
 
 Downscaled image (0.5×) is displayed
 
 Upscaled image (2×) is displayed
 
-image
-Image Shearing
+<img width="720" height="247" alt="image" src="https://github.com/user-attachments/assets/ba02516c-743d-44aa-aad9-b672544d305f" />
+
+# Image Shearing
 Original image is displayed Horizontally sheared image is displayed Vertically sheared image is displayed image image
 
-image
-Image Reflection
+<img width="730" height="485" alt="image" src="https://github.com/user-attachments/assets/a835cabc-f0e9-4c35-86fa-a08ac9b4e621" />
+
+# Image Reflection
 Original image is displayed
 
 Horizontally flipped image is displayed
@@ -114,14 +118,16 @@ Vertically flipped image is displayed
 
 Both-axis flipped image is displayed
 
-image
-Image Rotation
+<img width="710" height="472" alt="image" src="https://github.com/user-attachments/assets/3fd03044-19bd-4b0c-8374-005c122330cb" />
+
+# Image Rotation
 Original image is displayed
 
 45° rotated image is displayed
 
 90° rotated image is displayed
 
-image
-Result
+<img width="710" height="477" alt="image" src="https://github.com/user-attachments/assets/2089202d-7331-450d-9048-c627b6b476f9" />
+
+# Result
 Thus, various geometric transformations such as translation, scaling, shearing, reflection, and rotation are successfully performed using OpenCV. These transformations demonstrate how images can be spatially manipulated for different computer vision applications.
