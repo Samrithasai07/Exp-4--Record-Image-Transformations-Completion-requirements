@@ -37,6 +37,7 @@ Developed By: Name: Samritha R
 Register No: 212224040286
 
 # Step 1 Original Image and Image Translation
+```
 import cv2
 import numpy as np
 import matplotlib.pyplot as plt
@@ -52,25 +53,32 @@ translated_image = cv2.warpAffine(image, M_translation, (image.shape[1], image.s
 plt.imshow(cv2.cvtColor(translated_image, cv2.COLOR_BGR2RGB))  # Display the translated image
 plt.title("Translated Image")  
 plt.axis('off')
+```
 # Step 2: Image Scaling
+```
 fx, fy = 5.0, 2.0  
 scaled_image = cv2.resize(image, None, fx=fx, fy=fy, interpolation=cv2.INTER_LINEAR)
 plt.imshow(cv2.cvtColor(scaled_image, cv2.COLOR_BGR2RGB))  # Display the scaled image
 plt.title("Scaled Image")  # Set title
 plt.axis('off')
+```
 # Step 3: Image Shearing
+```
 shear_matrix = np.float32([[1, 0.5, 0], [0.5, 1, 0]])  # Shearing matrix
 sheared_image = cv2.warpAffine(image, shear_matrix, (image.shape[1], image.shape[0]))
 plt.imshow(cv2.cvtColor(sheared_image, cv2.COLOR_BGR2RGB))  # Display the sheared image
 plt.title("Sheared Image")  # Set title
 plt.axis('off')
+```
 # Step 4: Image Reflection
+```
 reflected_image = cv2.flip(image, 2)  # Flip the image horizontally (1 means horizontal flip)
 plt.imshow(cv2.cvtColor(reflected_image, cv2.COLOR_BGR2RGB))  # Display the reflected image
 plt.title("Reflected Image")  # Set title
 plt.axis('off')
-
+```
 # Step 5: Image Rotation
+```
 (height, width) = image.shape[:2]  # Get the image height and width
 angle = 45  # Rotation angle in degrees (rotate by 45 degrees)
 center = (width // 2, height // 2)  # Set the center of rotation to the image center
@@ -80,12 +88,15 @@ rotated_image = cv2.warpAffine(image, M_rotation, (width, height))  # Apply rota
 plt.imshow(cv2.cvtColor(rotated_image, cv2.COLOR_BGR2RGB))  # Display the rotated image
 plt.title("Rotated Image")  # Set title
 plt.axis('off')
+```
 # Step 6: Cropped Image
+```
 x, y, w, h = 100, 100, 200, 150  # Define the top-left corner (x, y) and the width (w) and height (h) of the crop
 cropped_image = image[y:y+h, x:x+w]
 plt.imshow(cv2.cvtColor(cropped_image, cv2.COLOR_BGR2RGB))  # Display the cropped image
 plt.title("Cropped Image")  # Set title
 plt.axis('off')
+```
 Output
 # Image Translation
 • Original image is displayed
